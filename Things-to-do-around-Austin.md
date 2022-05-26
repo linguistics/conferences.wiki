@@ -34,12 +34,12 @@ Google to find their current locations, also can check on twitter!
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
 * [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
 * [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts! on 6th street!
-* [Easy Tiger](http://easytigeraustin.com/) Coffee, Bread, Pastries in the morning
+* [Easy Tiger](http://easytigeraustin.com/) - Coffee, Bread, Pastries in the morning
 
 #### Great food and beverages
 * [Eureka!](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food. They even make their own ketchup!
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
-* [Central Market Cafe] (http://www.centralmarket.com/location.aspx) - Local grocery store with a nice casual cafe that caters to all dietary needs. Lots of free samples in the store too.
+* [Central Market Cafe](http://www.centralmarket.com/location.aspx) - Local grocery store with a nice casual cafe that caters to all dietary needs. Lots of free samples in the store too.
 * [Gus's Fried Chicken](http://gusfriedchicken.com/austin-texas-location/) - 6min walk, awesome fried chicken!
 
 #### Vegan
