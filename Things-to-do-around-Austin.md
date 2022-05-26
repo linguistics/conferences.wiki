@@ -94,9 +94,8 @@ Google to find their current locations, also can check on twitter!
 ### Theatre
 * [Long Center](http://thelongcenter.org)
 
-
 ### Getting around Austin
-No Uber or Lyft, but we have many quality alternatives:
+Uber and Lyft are both in Austin. There are also many quality alternatives:
 
 * [AustinCab](http://www.austincab.com/) - (512) 478-2222 
 * [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
