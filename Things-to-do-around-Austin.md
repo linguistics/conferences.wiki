@@ -1,6 +1,6 @@
-This page is under construction; not all information may be up to date.
-
 ![](http://www.nationsonline.org/gallery/USA/Austin-Texas-Skyline-Lady-Bird-Lake.jpg)
+
+Last edited May 2022. Based on [this wiki](https://github.com/clojureconj/clojureconj2016/wiki) compiled by Austin Clojure in 2016.
 
 ### Food & Drinks
 
@@ -101,5 +101,3 @@ Uber and Lyft are both in Austin. There are also many quality alternatives:
 * [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
 * [MetroBike](https://austin.bcycle.com/) - rent a bike and return it to any of the stations. Great option for getting around downtown.
 * Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
-
-Heavily based on [this wiki](https://github.com/clojureconj/clojureconj2016/wiki) compiled by Austin Clojure in 2016.
