@@ -163,7 +163,8 @@ Google to find their current locations, also can check on Twitter!
 ### Getting around Austin
 Uber and Lyft are both in Austin. There are also many quality alternatives:
 
-* [Capital Metro public transportation](https://www.capmetro.org/). Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).* [AustinCab](http://www.austincab.com/) - (512) 478-2222 
+* [Capital Metro public transportation](https://www.capmetro.org/). Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
+* [AustinCab](http://www.austincab.com/) - (512) 478-2222 
 * [MetroBike](https://austin.bcycle.com/) - rent a bike and return it to any of the stations. Great option for getting around downtown.
 * [Lime](https://www.li.me/locations), among others - Scooter Rental for exploring near-downtown areas
 * Various taxi services [(Yelp ratings)](https://www.yelp.com/search?cflt=taxis&find_loc=Austin%2C+TX)
