@@ -2,25 +2,31 @@
 
 Last edited May 2022. Based on [this wiki](https://github.com/clojureconj/clojureconj2016/wiki) compiled by Austin Clojure in 2016.
 
+### General info
+* [https://www.austintexas.org/](https://www.austintexas.org/)
+
 ### Food & Drinks
 
 #### Food Trucks
 Google to find their current locations, also can check on twitter!
 
 * [Kebabalicious](https://twitter.com/kebabalicious) - Turkish style wraps; halal menu options
-* [Barton Springs Picnic](http://www.thepicnicaustin.com/) - A Trailerpark of Trailers
+* [Barton Springs Picnic](http://www.thepicnicaustin.com/) - A Trailerpark of Trailers. South of the river in Barton Springs Park.
 * [Arlo's](http://www.arlostruck.com/) - vegan comfort food
 * My Thai Mom - small truck, at 1006 Congress Ave, Austin, TX 78701
-* [Garbo's](http://garboslobsteratx.com/trucks.html) - Lobster rolls (Temporarily closed as of 2022)
 * [Madras Dhaba](https://madras-dhaba.business.site/) - Indian food truck in East Austin with veggie and non-veg fare
+* [Rainey Street](https://www.austintexas.org/things-to-do/entertainment-districts/rainey-street/) - Food trucks, bars, mostly active on weekends. Near the river, walkable from downtown.
+* [The Vortex](https://vortexrep.org/calendar) - Manor Road, east of campus. Outdoor seating, homemade pasta and Italian dishes at [Patrizi’s](https://www.patrizis.com/) food truck and cocktails at[ Butterfly Bar](https://www.butterflybaraustin.com/); live music and theatre performances.
+* [Garbo's](http://garboslobsteratx.com/trucks.html) - Lobster rolls (Temporarily closed as of 2022)
 
 #### BBQ
 * [Cooper's](http://coopersbbqaustin.com/) - Downtown, Large variety of meats, neat indoor seating.
-* [Stubbs](http://www.stubbsaustin.com/) - Downtown, Live music and great BBQ
-* [Lambert's](http://www.lambertsaustin.com/) - Downtown, Pricey, but delicious gourmet BBQ
+* [Stubb’s](https://www.stubbsaustin.com/) - Downtown. Barbecue restaurant with live music venue in back
+* [Lambert's](http://www.lambertsaustin.com/) - Downtown. Pricey, but delicious gourmet BBQ.
+* [Iron Works](http://ironworksbbq.com/) - Good BBQ, downtown
+* [Black’s Barbecue](https://www.blacksbbq.com/austin) - barbecue meats, sides, desserts with indoor and outdoor seating. North Guadalupe Street, accessible from campus by bus.
 * [The Salt Lick](http://saltlickbbq.com/) - Driftwood (30 minute drive), Epic open pit BBQ in the heart of beautiful Central Texas hill country.
 * [The Salt Lick - Round Rock location](http://saltlickbbq.com/round-rock-menu/) - 30 min drive straight up 35 then take a right at RR. Come in the Spring and eat BBQ and see a RR Express Triple-A baseball game right beside Salt Lick.
-* [Iron Works](http://ironworksbbq.com/) - Good BBQ, walkable
 
 #### Tex-Mex
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
@@ -28,44 +34,66 @@ Google to find their current locations, also can check on twitter!
 * [Chuys](https://www.chuys.com/) - driveable, Great drinks and make sure you get the creamy jalapeno salsa!
 
 #### Breakfast 
-* [Slake](http://slakecafe.com/) - walkable, inexpensive, eggs/biscuts, breakfast tacos, baked goods
-* [Cafe Crepe of Austin](http://cafecrepeofaustin.com) - walkable, sweet, savory, breakfast 
+* [Slake](http://slakecafe.com/) - Downtown. Inexpensive, eggs/biscuts, breakfast tacos, baked goods
+* [Cafe Crepe of Austin](http://cafecrepeofaustin.com) - Downtown, sweet, savory, breakfast 
 * [Austin Java](https://austinjava.com/) - Coffee and breakfast. In South Austin.
-* [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
+* [The Hideout](http://www.hideouttheatre.com/coffeehouse) - downtown, Austin’s oldest independent coffee house, coffee and pastries
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
 * [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
 * [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts! on 6th street!
 * [Easy Tiger East Side](https://www.easytigerusa.com/location/east/) - A bakery, coffee shop and beer garden. Calm patio for weekday breakfast; more lively beergarden for weekend brunch.
 
+#### U.S.
+* [Hoover’s Cooking](https://www.hooverscooking.com/) - southern fare (fried chicken and catfish, po’ boys, desserts). Manor Road, east of campus
+
+#### Latin American
+* [Casa Colombia](https://www.casa-colombia.com/) - Colombian fare with full bar and aguas frescas. East Austin.
+* [El Chile Cafe y Cantina](https://www.elchilecafe.com/) - Mexican cuisine. Manor Road, East Austin.
+* [Mi Madre’s](https://www.mimadresrestaurant.com/) - Mexican food with rooftop mezcal bar [Techo](https://www.facebook.com/techomezcaleria/) behind
+
+#### International
+* [Aster’s](https://astersethiopiankitchen.com/) - Ethiopian restaurant. Northeast of campus, about 10-15 minutes by bus or 5-10 minutes by rideshare.
+* [Ramen Tatsu-Ya](https://www.toasttab.com/ramen-tatsu-ya-east-comal/v3) - modern take on Ramen and Japanese dishes. East Austin.
+
 #### Great food and beverages
 * [Eureka!](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food. They even make their own ketchup!
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
 * [Central Market Cafe](http://www.centralmarket.com/location.aspx) - Local grocery store with a nice casual cafe that caters to all dietary needs. Lots of free samples in the store too.
-* [Gus's Fried Chicken](http://gusfriedchicken.com/austin-texas-location/) - 6min walk, awesome fried chicken!
+* [Gus's Fried Chicken](http://gusfriedchicken.com/austin-texas-location/) - Downtown. Awesome fried chicken!
+* [Fareground Austin](https://www.faregroundaustin.com/) - several food, coffee, and cocktail options in an underground foodcourt space in the heart of downtown
 
-#### Vegan
+#### Vegetarian/Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
 * [Vegan Guide to Austin](http://www.redhotvegans.com/)
+* [Flower Child](https://www.iamaflowerchild.com/locations/austin-tx-downtown/?utm_source=Google&utm_medium=Organic&utm_campaign=Maps) - many vegetarian options; lighter cuisine
+* [Bouldin Creek Cafe](https://www.bouldincreekcafe.com/) - local Austin staple for vegetarian and vegan cuisine. South Austin.
 
 #### Pizza
-* [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal! (Temporarily closed as of 2022)
 * [Via 313](http://via313.com) and [Home Slice Pizza](http://homeslicepizza.com) - The Top Two [best pizza in Texas](http://www.onlyinyourstate.com/texas/12-pizza-joints-tx/)!
+* [HomeSlice](https://homeslicepizza.com/location/south-congress/) - Pizza with indoor and outdoor seating, and to-go on scenic South Congress Ave
+* [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal! (Temporarily closed as of 2022)
 
 #### Kosher
 [List of kosher places in Austin](http://www.chabadaustin.com/kosher-in-austin.html):
 * H.E.B. Kosher Store, 7025 Village Center, 512-502-8445 (Hot sandwiches and catering available)
 * Randall's - Kosher Bakery, 5311 Balcones Dr. (Fresh bagels, Pastries and cakes)
 
+#### Other
+* [Wheatsville Coop](https://wheatsville.coop/) - grocery store with prepared food section and outdoor eating area
 
 ### Unique places
 * [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
 
 ### Drinks
+* [Crown and Anchor](https://crownandanchorpub.com/) - bar open late with burgers, fries, vegetarian options; walking distance from north side of UT campus
 * [Easy Tiger East Side](https://www.easytigerusa.com/location/east/) - A bakery, coffee shop and beer garden. Calm patio for weekday breakfast; more lively beergarden for weekend brunch.
 * [Rainey Street](https://www.austintexas.org/things-to-do/entertainment-districts/rainey-street/) - By the river, walkable from downtown. A dozen or so bars all in a row.
+* [Schoolhouse Pub](http://www.schoolhousepub.com/) - English and American pub fare. On Manor Road in East Austin.
+* [Hopfield’s](http://hopfieldsaustin.com/) - French cuisine and bar with indoor and outdoor seating
 
 ### Coffee
-* [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Walkable. Excellent coffee, some of the best in town.
+* [Lucky Lab](https://www.luckylabcoffee.com/) - coffee shop with outdoor seating space walking distance from west side of campus
+* [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Downtown. Excellent coffee, some of the best in town.
 * [Fleet](http://www.fleetcoffee.com/) - Slight trip. Previous evangelist from Cuvee, a local roaster, opens up his own shop serving Madcap, Olympia and other specialty roasters. Features a drink including fruity pebbles along with excellent espresso and filter coffees.
 * [Buzzmill](https://www.buzzmillcoffee.com/) - coffee shop on East Side with food and cocktails; stays open late; indoor and outdoor seating
 
