@@ -77,7 +77,7 @@ Google to find their current locations, also can check on Twitter!
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal! (Temporarily closed as of 2022)
 
 #### Kosher
-[List of kosher places in Austin](http://www.chabadaustin.com/kosher-in-austin.html):
+* [List of kosher places in Austin](http://www.chabadaustin.com/kosher-in-austin.html)
 * H.E.B. Kosher Store, 7025 Village Center, 512-502-8445 (Hot sandwiches and catering available)
 * Randall's - Kosher Bakery, 5311 Balcones Dr. (Fresh bagels, Pastries and cakes)
 
