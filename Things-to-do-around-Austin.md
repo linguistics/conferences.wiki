@@ -51,13 +51,11 @@ Google to find their current locations, also can check on Twitter!
 #### U.S.
 * [Hoover’s Cooking](https://www.hooverscooking.com/) - southern fare (fried chicken and catfish, po’ boys, desserts). Manor Road, east of campus
 
-#### Latin American
+#### International
+* [Aster’s](https://astersethiopiankitchen.com/) - Ethiopian restaurant. Northeast of campus, about 10-15 minutes by bus or 5-10 minutes by rideshare.
 * [Casa Colombia](https://www.casa-colombia.com/) - Colombian fare with full bar and aguas frescas. East Austin.
 * [El Chile Cafe y Cantina](https://www.elchilecafe.com/) - Mexican cuisine. Manor Road, East Austin.
 * [Mi Madre’s](https://www.mimadresrestaurant.com/) - Mexican food with rooftop mezcal bar [Techo](https://www.facebook.com/techomezcaleria/) behind
-
-#### International
-* [Aster’s](https://astersethiopiankitchen.com/) - Ethiopian restaurant. Northeast of campus, about 10-15 minutes by bus or 5-10 minutes by rideshare.
 * [Ramen Tatsu-Ya](https://www.toasttab.com/ramen-tatsu-ya-east-comal/v3) - modern take on Ramen and Japanese dishes. East Austin.
 
 #### Great food and beverages
@@ -84,7 +82,7 @@ Google to find their current locations, also can check on Twitter!
 * Randall's - Kosher Bakery, 5311 Balcones Dr. (Fresh bagels, Pastries and cakes)
 
 #### Other
-* [Wheatsville Coop](https://wheatsville.coop/) - grocery store with prepared food section and outdoor eating area
+* [Wheatsville Co-op](https://wheatsville.coop/) - grocery store with prepared food section and outdoor eating area
 
 ### Unique places
 * [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
@@ -153,7 +151,7 @@ Google to find their current locations, also can check on Twitter!
 * [Hiking: Lady Bird Lake Trail](http://www.alltrails.com/trail/us/texas/the-trail-at-lady-bird-lake) - Dirt and Cement trails, great for runners.
 * [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views. [Another post about it](https://www.austintexas.org/austin-insider-blog/post/mount-bonnell-for-beginners/)
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
-* [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
+* [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. The original wiki creator recommended [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
 * [Zilker Park](http://zilkerpark.org/) - Giant walking/running/biking park, inside city limits
 
 ### Shopping
@@ -169,4 +167,4 @@ Uber and Lyft are both in Austin. There are also many quality alternatives:
 * [MetroBike](https://austin.bcycle.com/) - rent a bike and return it to any of the stations. Great option for getting around downtown.
 * [Lime](https://www.li.me/locations), among others - Scooter Rental for exploring near-downtown areas
 * Various taxi services [(Yelp ratings)](https://www.yelp.com/search?cflt=taxis&find_loc=Austin%2C+TX)
-* [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
+* [Car2go](https://www.car2go.com/US/en/) - rent a small car. On-street parking costs you nothing!
