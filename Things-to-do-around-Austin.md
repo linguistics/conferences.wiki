@@ -7,11 +7,12 @@ Last edited May 2022. Based on [this wiki](https://github.com/clojureconj/clojur
 #### Food Trucks
 Google to find their current locations, also can check on twitter!
 
-* [Kebabalicious](https://twitter.com/kebabalicious) - Turkish Style Wraps
+* [Kebabalicious](https://twitter.com/kebabalicious) - Turkish style wraps; halal menu options
 * [Barton Springs Picnic](http://www.thepicnicaustin.com/) - A Trailerpark of Trailers
 * [Arlo's](http://www.arlostruck.com/) - vegan comfort food
 * My Thai Mom - small truck, at 1006 Congress Ave, Austin, TX 78701
 * [Garbo's](http://garboslobsteratx.com/trucks.html) - Lobster rolls (Temporarily closed as of 2022)
+* [Madras Dhaba](https://madras-dhaba.business.site/) - Indian food truck in East Austin with veggie and non-veg fare
 
 #### BBQ
 * [Cooper's](http://coopersbbqaustin.com/) - Downtown, Large variety of meats, neat indoor seating.
@@ -34,7 +35,7 @@ Google to find their current locations, also can check on twitter!
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
 * [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
 * [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts! on 6th street!
-* [Easy Tiger](http://easytigeraustin.com/) - Coffee, Bread, Pastries in the morning
+* [Easy Tiger East Side](https://www.easytigerusa.com/location/east/) - A bakery, coffee shop and beer garden. Calm patio for weekday breakfast; more lively beergarden for weekend brunch.
 
 #### Great food and beverages
 * [Eureka!](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food. They even make their own ketchup!
@@ -60,12 +61,13 @@ Google to find their current locations, also can check on twitter!
 * [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
 
 ### Drinks
-* [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating. Sandwiches, sausages, cheese plates at lunch & dinner. This is a calmer part of 6th street and they have ping pong tables outdoors by the creek. 
-* [Rainey Street](https://www.google.com/maps/place/Rainey+St,+Austin,+TX+78701/@30.2614054,-97.740771,17z/data=!4m5!3m4!1s0x8644b5abd2d6eecb:0x681ac69d804a2038!8m2!3d30.2579117!4d-97.7390973) - Walkable. A dozen or so bars all in a row. 
+* [Easy Tiger East Side](https://www.easytigerusa.com/location/east/) - A bakery, coffee shop and beer garden. Calm patio for weekday breakfast; more lively beergarden for weekend brunch.
+* [Rainey Street](https://www.austintexas.org/things-to-do/entertainment-districts/rainey-street/) - By the river, walkable from downtown. A dozen or so bars all in a row.
 
 ### Coffee
 * [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Walkable. Excellent coffee, some of the best in town.
 * [Fleet](http://www.fleetcoffee.com/) - Slight trip. Previous evangelist from Cuvee, a local roaster, opens up his own shop serving Madcap, Olympia and other specialty roasters. Features a drink including fruity pebbles along with excellent espresso and filter coffees.
+* [Buzzmill](https://www.buzzmillcoffee.com/) - coffee shop on East Side with food and cocktails; stays open late; indoor and outdoor seating
 
 ### Music
 
