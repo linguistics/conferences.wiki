@@ -3,7 +3,8 @@
 Last edited May 2022. Based on [this wiki](https://github.com/clojureconj/clojureconj2016/wiki) compiled by Austin Clojure in 2016.
 
 ### General info
-* [https://www.austintexas.org/](https://www.austintexas.org/)
+* City website: [https://www.austintexas.org/](https://www.austintexas.org/)
+* [Austin Maps](https://www.austintexas.org/plan-a-trip/maps/)
 
 ### Food & Drinks
 
@@ -106,13 +107,34 @@ Google to find their current locations, also can check on twitter!
 
 ### Sights and Things to Do
 
+#### Austin Places (year-round)
+* [Barton Springs Pool](https://www.austintexas.gov/department/barton-springs-pool)
+* [Bullock Texas State History Museum](https://www.thestoryoftexas.com/) (very close to the UT campus)
+* [Texas Capitol](https://tspb.texas.gov/prop/tc/tc/capitol.html) (also very close to the UT campus)
+* [Central Austin Public Library](https://library.austintexas.gov/central-library)
+* [The Driskill Hotel](https://www.hyatt.com/en-US/hotel/texas/the-driskill/aushd?src=corp_lclb_gmb_seo_aushd) (historic building)
+* [Explore South Congress Street](https://www.austintexas.org/austin-insider-blog/post/around-town-south-congress/) - shop, eat, drink
+* [Explore Sixth Street](https://www.austintexas.org/austin-insider-blog/post/around-town-sixth-street/) (music, entertainment, etc.)
+* [Lady Bird Lake](https://www.austintexas.gov/page/lady-bird-lake) - hiking and biking trail 
+* [Lady Bird Johnson Wildflower Center](https://www.wildflower.org/)
+* [Laguna Gloria (“The Contemporary Austin”)](https://thecontemporaryaustin.org/lagunagloria/)
+* [Mayfield Park and Preserve](https://mayfieldpark.org/) - Hiking trails, flowers, and sometimes peacocks!
+* [Waterloo Greenway](https://waterloogreenway.org/)
+* [Zilker Park](https://www.austintexas.gov/department/zilker-metropolitan-park)
+* [Zilker Botanical Garden](https://zilkergarden.org/)
+
+#### Events
+* [Austin Events](https://www.austintexas.org/events/)
+* [Culturemap Austin events calendar](https://austin.culturemap.com/events/)
+
+#### Other places
 * [State Capitol](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
 * [Austin Duck Adventures](http://austinducks.com/) - A Bus .. that drives into the water! 
 * [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers.
 * [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks.
 * [Pinballz](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda.
 * [Hiking: Lady Bird Lake Trail](http://www.alltrails.com/trail/us/texas/the-trail-at-lady-bird-lake) - Dirt and Cement trails, great for runners.
-* [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views.
+* [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views. [Another post about it](https://www.austintexas.org/austin-insider-blog/post/mount-bonnell-for-beginners/)
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 * [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
 * [LBJ Presidential Library](http://www.lbjlibrary.org/) - driveable 
