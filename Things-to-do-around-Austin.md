@@ -8,8 +8,12 @@ Last edited May 2022. Based on [this wiki](https://github.com/clojureconj/clojur
 
 ### Food & Drinks
 
+#### General
+* [Food options on UT campus](https://housing.utexas.edu/dining) - Numerous restaurants of various types, coffee shops, etc.
+* [The Texas Union](https://universityunions.utexas.edu/texas-union) - Food, events, etc. on UT campus.
+
 #### Food Trucks
-Google to find their current locations, also can check on twitter!
+Google to find their current locations, also can check on Twitter!
 
 * [Kebabalicious](https://twitter.com/kebabalicious) - Turkish style wraps; halal menu options
 * [Barton Springs Picnic](http://www.thepicnicaustin.com/) - A Trailerpark of Trailers. South of the river in Barton Springs Park.
@@ -123,6 +127,19 @@ Google to find their current locations, also can check on twitter!
 * [Zilker Park](https://www.austintexas.gov/department/zilker-metropolitan-park)
 * [Zilker Botanical Garden](https://zilkergarden.org/)
 
+#### Austin Places (December)
+* [Mozart’s Coffee Annual Christmas Light Show](https://mozartscoffee.com/pages/annual-christmas-light-show)
+* [Austin Trail of Lights](https://austintrailoflights.org/) - Zilker Park; car required
+* [Peppermint Parkway](https://peppermintparkway.com/) - Circuit of the Americas; car required
+* [Blue Genie Art Bazaar](https://bluegenieartbazaar.com/) - shopping
+* [Armadillo Christmas Bazaar](https://armadillobazaar.com/) - shopping and various events
+
+#### Places to visit on UT campus
+* [Blanton Museum of Art](https://blantonmuseum.org/)
+* [Briscoe Center for American History](https://briscoecenter.org/)
+* [Harry Ransom Center](https://www.hrc.utexas.edu/)
+* [LBJ Presidential Library](http://www.lbjlibrary.org/)
+
 #### Events
 * [Austin Events](https://www.austintexas.org/events/)
 * [Culturemap Austin events calendar](https://austin.culturemap.com/events/)
@@ -137,7 +154,6 @@ Google to find their current locations, also can check on twitter!
 * [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views. [Another post about it](https://www.austintexas.org/austin-insider-blog/post/mount-bonnell-for-beginners/)
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 * [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
-* [LBJ Presidential Library](http://www.lbjlibrary.org/) - driveable 
 * [Zilker Park](http://zilkerpark.org/) - Giant walking/running/biking park, inside city limits
 
 ### Shopping
@@ -149,7 +165,8 @@ Google to find their current locations, also can check on twitter!
 ### Getting around Austin
 Uber and Lyft are both in Austin. There are also many quality alternatives:
 
-* [AustinCab](http://www.austincab.com/) - (512) 478-2222 
-* [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
+* [Capital Metro public transportation](https://www.capmetro.org/). Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).* [AustinCab](http://www.austincab.com/) - (512) 478-2222 
 * [MetroBike](https://austin.bcycle.com/) - rent a bike and return it to any of the stations. Great option for getting around downtown.
-* Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
+* [Lime](https://www.li.me/locations), among others - Scooter Rental for exploring near-downtown areas
+* Various taxi services [(Yelp ratings)](https://www.yelp.com/search?cflt=taxis&find_loc=Austin%2C+TX)
+* [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
